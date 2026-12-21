@@ -12,7 +12,7 @@ Dedicated to:
 
 * **Tracie Cloward:** The best third-grade teacher I know.
 * **My Mom, Sharon Cloward:** The best mom ever.
-* **And my six children:** Mckay, Sarah, Lauren, Morgan, Jake, and Luke.
+* **And my six children:** McKay, Sarah, Lauren, Morgan, Jake, and Luke.
 
 ## Foreword {.unnumbered}
 
