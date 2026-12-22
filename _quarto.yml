@@ -24,8 +24,8 @@ book:
 
   # Main book navigation order (uncomment each file as its PR is added).
   chapters:
-    - index.md                                          # Front Matter, Preface & Introduction
-    # - chapters/01-assessment-decisions-in-context.md  # Chapter 1
+    - index.md                                        # Front Matter, Preface & Introduction
+    - chapters/01-assessment-decisions-in-context.md  # Chapter 1
     # - chapters/02-sources-and-types-of-data.md        # Chapter 2
     # - chapters/03-metrics-of-assessment.md            # Chapter 3
     # - chapters/04-scores-used-in-testing.md           # Chapter 4
