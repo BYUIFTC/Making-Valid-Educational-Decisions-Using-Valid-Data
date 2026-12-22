@@ -126,3 +126,8 @@ main blockquote {
     box-shadow: none;
   }
 }
+
+/* Hide Quarto's automatic chapter number prefix (titles already say "Chapter 1 - ...") */
+.chapter-number {
+  display: none;
+}
