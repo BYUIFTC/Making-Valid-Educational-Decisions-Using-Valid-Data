@@ -51,7 +51,7 @@ To prevent accidental direct pushes, broken merges, or AI agents weakening tests
 3. Enable **Require status checks to pass before merging** and select **`Build & Verify Book`**.
 4. Go to **Issues → Labels → New label** and create a label named **`allow-ci-edits`** (description: *FTC approval to modify protected tests or CI workflows*).
    * Content PRs and AI agents never use this label.
-   * When FTC intentionally updates `tests/`, `.github/scripts/`, or `.github/workflows/`, apply `allow-ci-edits` to the PR—the workflow re-runs automatically and clears the guard.
+   * When FTC intentionally updates `tests/`, `.github/scripts/`, or `.github/workflows/`, apply `allow-ci-edits` to the PR—the workflow re-runs automatically and clears the guard....
 
 ### Managing Access
 
