@@ -1,6 +1,4 @@
-# Assessment Decisions in Context
-
-Chapter 1
+# Chapter 1 - Assessment Decisions in Context
 
 Chapter 1
 
