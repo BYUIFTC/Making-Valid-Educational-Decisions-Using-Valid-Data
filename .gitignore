@@ -1,2 +1,17 @@
+# Quarto build & cache artifacts
+_book/
+.quarto/
 /.quarto/
-**/*.quarto_ipynb
+*_cache/
+*_files/
+
+# Python & pytest cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
