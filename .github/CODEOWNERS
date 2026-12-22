@@ -1,0 +1,19 @@
+# Protected engineering, guardrail, and automation files.
+# Intentionally omits a blanket `*` rule so faculty can self-merge chapter
+# edits once the `Build & Verify Book` CI check passes.
+
+# Protect CODEOWNERS itself, CI workflows, and check_book.py
+/.github/                  @BYUIFTC/ftc-programmers
+
+# Protect automated test suite and repo config
+/tests/                    @BYUIFTC/ftc-programmers
+/styles.css                @BYUIFTC/ftc-programmers
+/.gitignore                @BYUIFTC/ftc-programmers
+
+# Protect AI rules and FTC/faculty documentation
+/AGENTS.md                 @BYUIFTC/ftc-programmers
+/README.md                 @BYUIFTC/ftc-programmers
+/docs/PROFESSOR-GUIDE.md   @BYUIFTC/ftc-programmers
+
+# Left commented out so Brother Cloward can add/reorder chapters himself
+# /_quarto.yml             @BYUIFTC/ftc-programmers

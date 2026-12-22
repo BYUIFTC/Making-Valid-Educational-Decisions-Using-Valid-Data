@@ -57,7 +57,7 @@ jobs:
           git fetch --no-tags --depth=1 origin "${BASE_REF}" || true
           PROTECTED_CHANGES=$(
             git diff --name-only "origin/${BASE_REF}...HEAD" \
-              | grep -E '^(tests/|\.github/scripts/|\.github/workflows/)' || true
+              | grep -E '^(tests/|\.github/scripts/|\.github/workflows/|\.github/CODEOWNERS$)' || true
           )
 
           if [ -n "${PROTECTED_CHANGES}" ] && [ "${ALLOW_CI_EDITS}" != "true" ]; then
