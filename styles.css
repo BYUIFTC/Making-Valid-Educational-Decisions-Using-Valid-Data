@@ -131,3 +131,14 @@ main blockquote {
 .chapter-number {
   display: none;
 }
+
+/* Remove the small leading space left behind after hiding .chapter-number */
+.chapter-title {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.sidebar-item-text:has(.chapter-number),
+h1.title:has(.chapter-number) {
+  text-indent: -0.25em;
+}
