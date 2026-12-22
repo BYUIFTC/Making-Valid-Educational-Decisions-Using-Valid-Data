@@ -1,40 +1,115 @@
-name: Publish Book
+# =============================================================================
+# GitHub Actions Workflow: Build, Test & Publish Textbook
+# Maintainer: BYU-Idaho Faculty Technology Center (FTC)
+#
+# What this workflow does:
+#   - On Pull Requests to `main`:
+#       1. Blocks unauthorized edits to `tests/` and CI scripts (unless FTC
+#          applies the `allow-ci-edits` label).
+#       2. Runs `pytest` (config, QA script, and Markdown/math/table checks).
+#       3. Renders the full Quarto book into `_book/`.
+#       4. Runs `.github/scripts/check_book.py` on the rendered HTML.
+#       (Never deploys to the live site from a PR.)
+#   - On pushes to `main` (merged PRs) or manual runs (`workflow_dispatch`):
+#       Runs the full test + build pipeline, then deploys `_book/` to GitHub Pages.
+# =============================================================================
+
+name: Build, Test & Publish Book
 
 on:
+  pull_request:
+    branches: [main]
+    # Re-run automatically when FTC adds/removes the `allow-ci-edits` label.
+    types: [opened, synchronize, reopened, labeled, unlabeled]
   push:
     branches: [main]
   workflow_dispatch:
 
+# Least-privilege default: `build-and-test` only needs read access to the repo.
+# Write access for GitHub Pages is granted ONLY to the `deploy` job below.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# Let PR runs cancel stale builds quickly, while keeping live Pages deploys queued.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  build:
+  build-and-test:
+    name: Build & Verify Book
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Full history on PRs lets `git diff` accurately inspect changed files.
+          fetch-depth: ${{ github.event_name == 'pull_request' && 0 || 1 }}
 
+      # --- Guardrail: Prevent AI agents or content PRs from altering tests/CI ---
+      - name: Block unauthorized test or CI edits on PRs
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          ALLOW_CI_EDITS: ${{ contains(github.event.pull_request.labels.*.name, 'allow-ci-edits') }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin "${BASE_REF}" || true
+          PROTECTED_CHANGES=$(
+            git diff --name-only "origin/${BASE_REF}...HEAD" \
+              | grep -E '^(tests/|\.github/scripts/|\.github/workflows/)' || true
+          )
+
+          if [ -n "${PROTECTED_CHANGES}" ] && [ "${ALLOW_CI_EDITS}" != "true" ]; then
+            echo "::error::This PR modifies protected test or CI files:"
+            echo "${PROTECTED_CHANGES}"
+            echo ""
+            echo "AI agents and content PRs must NOT edit tests or CI workflows."
+            echo "If this is an intentional FTC maintenance change, apply the 'allow-ci-edits' label."
+            exit 1
+          fi
+          echo "Protected files check passed."
+
+      # --- Step 1: Fast Python unit & Markdown content tests ---
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test dependencies
+        run: python3 -m pip install --upgrade pip pytest pyyaml
+
+      - name: Run automated test suite
+        run: pytest -v
+
+      # --- Step 2: Render Quarto textbook into `_book/` ---
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Render book
         run: quarto render
 
+      # --- Step 3: Verify rendered HTML, images, and internal links ---
+      - name: Verify rendered book (images & links)
+        run: python3 .github/scripts/check_book.py
+
+      # --- Step 4: Package `_book/` for Pages (main/manual runs only) ---
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _book
 
   deploy:
-    needs: build
+    name: Deploy to GitHub Pages
+    # Never deploy from Pull Requests; only run after `build-and-test` succeeds.
+    if: github.event_name != 'pull_request'
+    needs: build-and-test
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

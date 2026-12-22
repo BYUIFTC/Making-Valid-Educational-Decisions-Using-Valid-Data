@@ -10,9 +10,9 @@ By R. Dean Cloward, Ph.D.
 
 Dedicated to:
 
-* **Tracie Cloward:** The best third-grade teacher I know.
-* **My Mom, Sharon Cloward:** The best mom ever.
-* **And my six children:** McKay, Sarah, Lauren, Morgan, Jake, and Luke.
+- **Tracie Cloward:** The best third-grade teacher I know.
+- **My Mom, Sharon Cloward:** The best mom ever.
+- **And my six children:** McKay, Sarah, Lauren, Morgan, Jake, and Luke.
 
 ## Foreword {.unnumbered}
 
@@ -24,17 +24,17 @@ This book is designed for the learning of college students who are majoring in s
 
 The need for highly-trained teachers with an aptitude and heart for teaching children with disabilities is great and growing. Millions of children and students across the United States are in Special Education (7.2 million at last count in 2021)[^1]. Countless decisions are made about each of them every day. Some are huge decisions (for example, are they eligible for special education or should this child be suspended for their behavior) and some are minor (for example, does the child understand this concept and are they ready to move on). Yet, each decision determines in a significant way the success of a child. This book will serve you in making better decisions for them and ultimately serving their needs better each day.
 
-[^1]: COE - Students With Disabilities
+[^1]: [COE - Students With Disabilities](https://nces.ed.gov/programs/coe/indicator/cgg/students-with-disabilities)
 
 ::: {.callout-note title="Case Study: Emily"}
 ![Emily, a nine-year-old girl with Down syndrome](images/emily.jpg)
 
 Emily is a nine-year-old with Down syndrome. You are asked to make a decision as a Special Education team about half-day or full-day kindergarten, what services she will need while there, and if she will need an aide to assist her. The decision will be made by your multidisciplinary team (MDT), based on data collected for that decision.
 
-* What data will you collect?
-* How will you collect it?
-* How will you present that information back to the team, including the parent?
-* How will you know if you have the right data, enough data, or if the data is valid for this decision?
+- What data will you collect?
+- How will you collect it?
+- How will you present that information back to the team, including the parent?
+- How will you know if you have the right data, enough data, or if the data is valid for this decision?
 :::
 
 By the end of this book, you will be able to answer these questions, along with many others. It is critical that you invest in your own learning. Take it seriously and own your own learning. At the end of this chapter, we will talk about your commitment to learn.
@@ -58,6 +58,7 @@ Before getting into the meat of this book, we will teach some principles of lear
 ### The Learning Model of BYU-Idaho {.unnumbered}
 
 #### Principles of Learning {.unnumbered}
+
 1. Exercise faith in the Lord Jesus Christ as a principle of action and power.
 2. Understand that true teaching is done by and with the Holy Ghost.
 3. Lay hold upon the word of God—as found in the Holy Scriptures and in the words of the prophets—in all disciplines.
@@ -65,6 +66,7 @@ Before getting into the meat of this book, we will teach some principles of lear
 5. Love, serve and teach one another.
 
 #### Learning Model Process Steps {.unnumbered}
+
 1. Prepare
 2. Teach one another
 3. Ponder and prove
@@ -75,45 +77,49 @@ Before getting into the meat of this book, we will teach some principles of lear
 
 Resources to improve our learning (watch them in this order, prioritized based on concepts I want you to learn):
 
-1. Elder Bednar video: *Being an Agent to Act* (2:55)
-2. Watch this video: *Specificity in Prayer* video made for faculty, but great with students (4:33)
-3. President Oaks (as Pres. of BYU): *Expectations at BYU*
-   * Look at 6, 8, and the story under 3, if not all of it.
+1. Elder Bednar video: [*Being an Agent to Act*](https://www.churchofjesuschrist.org/media/video/2016-03-0019-being-an-agent-to-act?lang=eng) (2:55)
+2. Watch this video: [*Specificity in Prayer*](https://video.byui.edu/media/t/1_qycyfdbm) video made for faculty, but great with students (4:33)
+3. President Oaks (as Pres. of BYU): [*Expectations at BYU*](https://speeches.byu.edu/talks/dallin-h-oaks/expectations-byu/)
+    - Look at 6, 8, and the story under 3, if not all of it.
 4. Interview with Elder Bednar:
-   * Part 1: *The Importance of Teaching in the Gospel, part 1* (31:12)
-   * Part 2: *The Importance of Teaching in the Gospel, part 2* (31:06)
-5. Short excerpt from General Conference by Elder Bednar: *Things to Act and Things to be Acted Upon* (0:56)
-6. Read this short talk from Elder Kevin S. Hamilton: *"Act ... Not ... Acted Upon"*
-7. General Conference talk by Pres. Faust: *A Day When*
-8. Fun interplay teaching about Agency: *Act for Themselves* (18:40)
+    - Part 1: [*The Importance of Teaching in the Gospel, part 1*](https://www.churchofjesuschrist.org/media/video/2012-03-0019-the-importance-of-teaching-in-the-gospel-part-1?lang=eng) (31:12)
+    - Part 2: [*The Importance of Teaching in the Gospel, part 2*](https://www.churchofjesuschrist.org/media/video/2012-03-0026-the-importance-of-teaching-in-the-gospel-part-2?lang=eng) (31:06)
+5. Short excerpt from General Conference by Elder Bednar: [*Things to Act and Things to be Acted Upon*](https://www.churchofjesuschrist.org/media/video/2012-08-1320-things-to-act-and-things-to-be-acted-upon?lang=eng) (0:56)
+6. Read this short talk from Elder Kevin S. Hamilton: [*"Act ... Not ... Acted Upon"*](https://www.churchofjesuschrist.org/study/liahona/2018/03/afs-local-news/local-news-001?lang=eng)
+7. General Conference talk by Pres. Faust: [*A Day When*](https://www.churchofjesuschrist.org/media/video/2012-08-1450-a-day-when?lang=eng&alang=eng)
+8. Fun interplay teaching about Agency: [*Act for Themselves*](https://www.churchofjesuschrist.org/media/video/2012-08-1260-act-for-themselves?lang=eng&alang=eng) (18:40)
 
 ### Other Helps {.unnumbered}
 
 **Tutoring**
-* Tutoring recommendation/counsel
-* Tutoring (videos, tutoring, other helps)
+
+- [Tutoring recommendation/counsel](https://video.byui.edu/media/t/0_q2cnijxi)
+- [Tutoring](https://www.byui.edu/academic-support-centers/tutoring-center) (videos, tutoring, other helps)
 
 **Other Academic Services**
-* Study buddy
-* Study Skills (videos, classes, tips)
-* Reading Center
-* Math lab / study center
-* Presentation help
-* Writing Center
-* Disability Services
+
+- [Study buddy](https://www.byui.edu/reading-center/study-buddy-program)
+- [Study Skills](https://www.byui.edu/academic-support-centers/study-skills) (videos, classes, tips)
+- [Reading Center](https://www.byui.edu/academic-support-centers/reading-center)
+- [Math lab / study center](https://www.byui.edu/academic-support-centers/math)
+- [Presentation help](https://www.byui.edu/academic-support-centers/presentation-practice-center)
+- [Writing Center](https://www.byui.edu/academic-support-centers/writing)
+- [Disability Services](https://www.byui.edu/disability-services)
 
 **Health Services**
-* Counseling Center (Autism mentoring, self-help, counseling)
-* Health Center
+
+- [Counseling Center](https://www.byui.edu/counseling-center/) (Autism mentoring, self-help, counseling)
+- [Health Center](https://www.byui.edu/health-center)
 
 **Sharpen your saw ... Campus Activities**
-* Main page
-* Services activities (many are with disabled students, adults, and children)
-* Outdoor activities
-* Talent activities
-* Sports activities
-* Fitness activities
-* Social activities
+
+- [Main page](https://www.byui.edu/activities)
+- [Services activities](https://www.byui.edu/activities/i-serve) (many are with disabled students, adults, and children)
+- [Outdoor activities](https://www.byui.edu/activities/outdoor)
+- [Talent activities](https://www.byui.edu/activities/talent)
+- [Sports activities](https://www.byui.edu/activities/sports)
+- [Fitness activities](https://www.byui.edu/activities/fitness)
+- [Social activities](https://www.byui.edu/activities/social)
 
 ## How Will You Experience This Course? {.unnumbered}
 

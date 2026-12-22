@@ -1,5 +1,16 @@
+# =============================================================================
+# Quarto Book Configuration
+# Textbook: Making Valid Educational Decisions Using Valid Data
+# Maintainer: BYU-Idaho Faculty Technology Center (FTC)
+#
+# CRITICAL: Every uncommented file listed under `chapters:` or `appendices:`
+# MUST exist in the repository, or the automated build will fail.
+# =============================================================================
+
 project:
   type: book
+  # Output folder for the compiled website.
+  # Must stay `_book` — both GitHub Actions (publish.yml) and check_book.py expect it.
   output-dir: _book
 
 book:
@@ -7,11 +18,37 @@ book:
   subtitle: "The Collection and Use of Data in Special Education Decision-Making"
   author: "R. Dean Cloward, Ph.D."
   cover-image: images/cover.jpg
+  # Enables the built-in full-text search bar in the textbook sidebar.
+  search: true
+
+  # Main book navigation order (uncomment each file as its PR is added).
   chapters:
-    - index.md
+    - index.md                                          # Front Matter, Preface & Introduction
+    # - chapters/01-assessment-decisions-in-context.md  # Chapter 1
+    # - chapters/02-sources-and-types-of-data.md        # Chapter 2
+    # - chapters/03-metrics-of-assessment.md            # Chapter 3
+    # - chapters/04-scores-used-in-testing.md           # Chapter 4
+    # - chapters/05-developing-norm-referenced-tests.md # Chapter 5
+    # - chapters/06-test-utility.md                     # Chapter 6
+    # - chapters/07-validity-in-assessment.md           # Chapter 7
+    # - glossary.md                                     # Glossary (use {.unnumbered} on H1)
+
+  # Quarto automatically labels files under `appendices:` as A, B, C...
+  # Uncomment this entire block once the first appendix file is added.
+  # appendices:
+  #   - appendices/a1-learning-model.md                 # Appendix A.1: Learning Model
+  #   - appendices/a2-make-it-stick.md                  # Appendix A.2: Make It Stick Summary
+  #   - appendices/a3-informed-consent-pwn.md           # Appendix A.3: Informed Consent & PWN
 
 format:
   html:
     theme: cosmo
+    # Shared stylesheet that auto-centers and frames images/tables so AI never writes inline HTML.
+    css: styles.css
+    # Right-hand "On this page" table of contents for easy student navigation.
     toc: true
+    toc-depth: 3
+    # Automatically numbers chapters and headings (skip with {.unnumbered} on Preface/Glossary).
     number-sections: true
+    # Renders LaTeX statistical formulas (Chapters 3 & 4) cleanly in all browsers.
+    html-math-method: mathjax
