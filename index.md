@@ -27,7 +27,7 @@ The need for highly-trained teachers with an aptitude and heart for teaching chi
 [^1]: [COE - Students With Disabilities](https://nces.ed.gov/programs/coe/indicator/cgg/students-with-disabilities)
 
 ::: {.callout-note title="Case Study: Emily"}
-![Emily, a nine-year-old girl with Down syndrome](images/emily.jpg){fig-alt="Emily, a nine-year-old girl with Down syndrome"}
+![Emily, a nine-year-old girl with Down syndrome](images/intro/emily.jpg){fig-alt="Emily, a nine-year-old girl with Down syndrome"}
 
 Emily is a nine-year-old with Down syndrome. You are asked to make a decision as a Special Education team about half-day or full-day kindergarten, what services she will need while there, and if she will need an aide to assist her. The decision will be made by your multidisciplinary team (MDT), based on data collected for that decision.
 

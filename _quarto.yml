@@ -17,7 +17,7 @@ book:
   title: "Making Valid Educational Decisions Using Valid Data"
   subtitle: "The Collection and Use of Data in Special Education Decision-Making"
   author: "R. Dean Cloward, Ph.D."
-  cover-image: images/cover.jpg
+  cover-image: images/intro/cover.jpg
   cover-image-alt: "Book cover for Making Valid Educational Decisions Using Valid Data by R. Dean Cloward, Ph.D."
   # Enables the built-in full-text search bar in the textbook sidebar.
   search: true

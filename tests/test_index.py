@@ -157,7 +157,7 @@ def test_core_front_matter_elements_preserved(index_text: str) -> None:
         ("Book title", "Making Valid Educational Decisions Using Valid Data"),
         ("Author credit", "R. Dean Cloward"),
         ("Emily case study callout", "Case Study: Emily"),
-        ("Emily image", "images/emily.jpg"),
+        ("Emily image", "images/intro/emily.jpg"),
         ("Course engagement table (Wading)", "**Wading**"),
         ("Course engagement table (Snorkeling)", "**Snorkeling**"),
         ("Course engagement table (Scuba Diving)", "**Scuba Diving**"),
