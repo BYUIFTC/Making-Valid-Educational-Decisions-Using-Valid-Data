@@ -1,9 +1,5 @@
 # Chapter 1 - Assessment Decisions in Context
 
-Chapter 1
-
-Assessment Decisions in Context
-
 ## Introductory activity
 
 How do you use data to make decisions in your own life? Take a second to make a list of five ways you use data to make decisions about your learning, about eating, about socializing, about work, big decisions and little decisions too. Then list how you collect that data. Doing this activity will prime the pump and help you learn the content of this chapter better.
