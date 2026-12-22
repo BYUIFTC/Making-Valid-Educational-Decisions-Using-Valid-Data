@@ -34,7 +34,7 @@ Valid data is accurate, reliable, robust, and complete. Accurate data answers th
 
 While all data will contain some errors and biases, it is the examiner's responsibility to minimize those errors and biases. We will also address how to minimize threats to validity.
 
-![](../images/chapter-1/ch01-four-pillars-valid-data.png){fig-alt="Diagram of the four components of valid data: accurate, reliable, robust, and complete."}
+![The four pillars of valid data—Accurate, Reliable, Robust, and Complete—supporting valid special education decisions](../images/chapter-1/ch01-four-pillars-valid-data.png)
 
 ### How do we use data in valid ways?
 
@@ -62,19 +62,19 @@ Special Education teachers are making decisions all day every day. This textbook
 
 Below is a graphic of the process from referral, including MTSS, to placement.
 
-![](../images/chapter-1/ch01-mtss-to-iep-process.png){fig-alt="Flowchart showing the process from MTSS referral through IEP and re-evaluation."}
+![Flowchart of the special education process from MTSS through MDT meetings, RIOT assessment, 60-day timeline, eligibility criteria, and IEP meeting](../images/chapter-1/ch01-mtss-to-iep-process.png)
 
 The multi-tiered system of support (MTSS) is a general education process that you may participate in as a special education teacher, but it remains the general education staffs’ responsibility. When a child fails to succeed in the regular education classroom, the teacher will modify instruction, provide remediation, or solicit outside help. Almost all students require assistance at tier one. Progress monitoring, like curriculum-based measures (CBM), is used to screen for possible problems and monitor ongoing growth and learning. This is labeled Effective Differentiated Instruction. Remediation is targeted at the whole class or large portions of the class. Occasionally, students are individually served, but not systematically.
 
 Special education staff may by consulting with the regular education teacher about what can be done with specific students.
 
-![](../images/chapter-1/ch01-mtss-pyramid-1.png){fig-alt="MTSS pyramid illustrating tier one and differentiated instruction."}
+![MTSS pyramid showing Tier 1 universal support (80–90% of students), Tier 2 targeted intervention (5–15%), and Tier 3 intensive intervention (1–5%)](../images/chapter-1/ch01-mtss-pyramid-1.png)
 
 When children continue to struggle at tier one, more significant interventions are employed. Again, data comes from progressing monitoring (assessments like CBM) and occasionally from individually or small-group administered measures. Interventions are focused on small groups of students. While almost 100% of students benefit from tier one, only about 15 percent of students are engaged in tier two. Other professionals may be involved as well, like a literacy coach, grade-level peers, special education staff, and school administrators. Progress is reviewed regularly, even weekly, over 6–8 weeks with 6–8 data points to determine if the child stays at tier two or is moved back to tier one or up to tier three. Substantial progress would justify a move back to tier one, while failure to progress enough would justify a move to tier three.
 
 Tier three is designed to be individualized to the specific needs of a small group of students (3–5 students). The interventions are not only tailored to their needs but tend to be more intensive and for longer periods of time. MTSS is often done using station teaching, where homogeneous groups of students across an entire grade level are paired with teachers and aides from the same grade level and from special education. Children in this group tend to be children with disabilities, second-language learners, and children from poverty or other high-risk groups. Progress monitoring is always done weekly at tier three and adjustments to instruction and interventions are made in connection with the progress made or not made.
 
-![](../images/chapter-1/ch01-mtss-pyramid-2.jpg){fig-alt="MTSS pyramid illustrating increasingly intensive support across tiers."}
+![Tiered funnel diagram showing Tier I universal level (80–90%), Tier II targeted level (5–15%), and Tier III intensive level (1–5%) supports](../images/chapter-1/ch01-mtss-pyramid-2.jpg)
 
 Some students will not make enough progress to warrant being moved back down to a lower tier. In such cases, the MTSS team should consider if the child may have a disability. If a disability is suspected, then the team should refer the child to the multidisciplinary team (MDT) for assessment. This referral should be in writing to document legally that the referral was made. This protects the child and the school. The MDT should respond to the MTSS and the parent within 10 days and should schedule the first multidisciplinary team meeting. Up to this point, the parent should have been involved in the process, but legally was not required to be involved. From this point forward, the MDT must include the parent in all discussions and decisions.
 
@@ -103,19 +103,19 @@ If determined eligible, then the team will proceed to an Individualized Educatio
 
 If the student meets the first criteria, but not all three, then the child should be served under 504 with an appropriately written accommodation plan. This is most typically developed by the general education team in consultation with the special education staff as needed.
 
-![](../images/chapter-1/ch01-eligibility-504-iep-decision.png){fig-alt="Decision diagram showing pathways to IDEA eligibility, a Section 504 plan, or general education."}
+![Decision flowchart showing MDT eligibility outcomes: return to MTSS if no criteria met, create a 504 plan if only the first or first two criteria are met, or write an IEP if all three are met](../images/chapter-1/ch01-eligibility-504-iep-decision.png)
 
 The MDT for initial evaluation is also the same group that will write the initial IEP. Thus, often the team will progress to writing it as part of the same meeting used to determine the child’s eligibility. The steps to create an IEP must be followed in a specific order and should be logical to the creators, but often IEP teams are tempted to begin talking about where the services will be provided (placement) before even talking about the goals or services themselves. This is often precipitated by the parent as they want to know if the child will be with their friends or who (the teacher) will be taking care of their child. Placement is the last thing to be discussed in the components of the IEP. Before determining any part of the IEP, the team must determine the current level of functioning of the child, called the present level of performance (PLOPS) or (Present Level of Academic Achievement and Functional Performance or PLAAFP).  These are based on the initial assessment data, data from MTSS, and from the child’s cumulative file.
 
 Then the team determines to what level the child needs to and is capable of progressing, called the goals. The goals should be specific, measurable, achievable, relevant and realistic, and time-sensitive. For appropriate comparison, the PLOPS should also be SMART.
 
-![](../images/chapter-1/ch01-smart-goals.jpg){fig-alt="SMART goals diagram showing specific, measurable, achievable, relevant, and time-sensitive goals."}
+![Infographic explaining SMART goals: Specific, Measurable, Attainable, Realistic and Relevant, and Time-Specific](../images/chapter-1/ch01-smart-goals.jpg)
 
 The goals are followed by the means to accomplish the goals: Specially designed instruction (SDI). This is based on the PLOPS and goals. Further, the initial assessment data is referenced to inform the decision. They should be tied to the state standards and provide access to the general curriculum for the child with a disability based on the child’s needs. These are followed by decisions about supplemental aids and services (related services) needed to access the SDI and accomplish the goals. Despite all these provisions, some modifications will still need to be made in the classroom and in the school. These can be grouped into two categories: Accommodations and adaptations. Accommodations provide access, but do not modify the curriculum or services, while adaptations modify the content (what), process (how), and provisions (when, who, where) of what is taught. The modifications are written in conjunction with the placement decision and they are interactive. The IEP must, by law, place the child in the Least Restrictive Environment (LRE).
 
 As you can see, assessment data is used at each stage of the process through MTSS, eligibility and writing the IEP. While all the team members carry some responsibility for gathering the assessment data, the teachers carry the most, beginning with the general education teachers and then ending with the special education teachers. The steps are simplified in the next figure.
 
-![](../images/chapter-1/ch01-iep-steps-flow.png){fig-alt="Flowchart of the ordered steps for developing an IEP."}
+![Sequence diagram of IEP steps: PLOPS, Goals, Specially Designed Instruction, Supplemental Aids and Services, Modifications, and Placement](../images/chapter-1/ch01-iep-steps-flow.png)
 
 ### Provisions of the law to Know
 
@@ -156,7 +156,7 @@ transactions. See 45 CFR § 160.103. Health care providers include institutional
 
 5 - FERPA vs. HIPAA - graphic taken from CDC. gov website, link below.
 
-![](../images/chapter-1/ch01-ferpa-vs-hipaa.png){fig-alt="Graphic comparing FERPA and HIPAA privacy protections."}
+![CDC comparison chart contrasting FERPA and HIPAA by who must comply, protected information, and permitted disclosures](../images/chapter-1/ch01-ferpa-vs-hipaa.png)
 
 #### Child Abuse Reporting
 
@@ -216,7 +216,7 @@ Below is a list of some of the decisions that a special education teacher will m
 
 These decisions fall into four categories based on the temporal position between MTSS and post-IEP. They can be seen best using this figure below:
 
-![](../images/chapter-1/ch01-decision-categories-timeline.png){fig-alt="Timeline grouping decisions across MTSS, eligibility, IEP, and post-IEP stages."}
+![Timeline mapping special education decisions—pre-referral, entitlement, and post-entitlement accountability—across the MTSS-to-IEP process](../images/chapter-1/ch01-decision-categories-timeline.png)
 
 ### Ethics
 
