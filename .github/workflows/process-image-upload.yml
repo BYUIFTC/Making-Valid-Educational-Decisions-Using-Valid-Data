@@ -1,0 +1,77 @@
+name: Process Uploaded Assets
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: asset-upload-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  upload-to-pr:
+    if: |
+      contains(github.event.issue.labels.*.name, 'asset-upload') &&
+      (github.event.action == 'opened' || github.event.label.name == 'asset-upload') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install PDF and image dependencies
+        run: pip install pypdf pillow
+
+      - name: Download attachments and extract PDF images
+        id: process
+        env:
+          OUT_DIR: ${{ runner.temp }}/asset-upload
+        run: python .github/scripts/process_issue_uploads.py
+
+      - name: Create Pull Request
+        id: cpr
+        if: steps.process.outputs.saved_count != '0' && steps.process.outputs.saved_count != ''
+        uses: peter-evans/create-pull-request@v8
+        with:
+          # Optional: uncomment after adding a fine-grained PAT or GitHub App token
+          # so PRs created by this workflow trigger "Build & Verify Book" automatically.
+          # token: ${{ secrets.IMAGE_BOT_TOKEN }}
+          add-paths: images/
+          branch: ${{ steps.process.outputs.branch_name }}
+          base: main
+          delete-branch: true
+          commit-message: ${{ steps.process.outputs.pr_title }}
+          title: ${{ steps.process.outputs.pr_title }}
+          body-path: ${{ runner.temp }}/asset-upload/pr_body.md
+
+      - name: Comment on issue with results
+        if: always() && steps.process.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          OUT_DIR: ${{ runner.temp }}/asset-upload
+          PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
+        run: |
+          COMMENT_FILE="$OUT_DIR/issue_comment.md"
+          if [ ! -f "$COMMENT_FILE" ]; then
+            exit 0
+          fi
+          if [ -n "$PR_URL" ]; then
+            {
+              printf '**Pull Request opened:** %s\n\n' "$PR_URL"
+              cat "$COMMENT_FILE"
+            } > "$OUT_DIR/final_comment.md"
+            gh issue comment "$ISSUE_NUMBER" --body-file "$OUT_DIR/final_comment.md"
+          else
+            gh issue comment "$ISSUE_NUMBER" --body-file "$COMMENT_FILE"
+          fi

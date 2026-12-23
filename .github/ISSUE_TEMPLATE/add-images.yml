@@ -1,0 +1,63 @@
+name: "Upload Images or Chapter PDF"
+description: "Drag and drop images or a chapter PDF to automatically open a PR in images/."
+title: "Assets: "
+labels: ["asset-upload"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Upload one or more **images** (`.png`, `.jpg`, `.jpeg`, `.gif`, `.webp`) or a **chapter PDF** (`.pdf`).
+        An automated workflow will save the image files into the folder you choose and open a pull request with a ready-to-copy Codex prompt.
+
+  - type: dropdown
+    id: target_folder
+    attributes:
+      label: Target folder
+      description: Where should these images be saved?
+      options:
+        - images/chapter-1
+        - images/chapter-2
+        - images/chapter-3
+        - images/chapter-4
+        - images/chapter-5
+        - images/chapter-6
+        - images/chapter-7
+        - images/appendices
+        - images/glossary
+        - images/cover
+    validations:
+      required: true
+
+  - type: upload
+    id: upload_file
+    attributes:
+      label: Upload image or PDF
+      description: "Drag and drop a PNG, JPG, GIF, WebP, or PDF here. Need to add more than one file? Drop extras into the instructions box below."
+    validations:
+      required: false
+
+  - type: input
+    id: custom_filename
+    attributes:
+      label: Optional filename or prefix
+      description: "For a single image (or replacing an existing file), enter the exact name (e.g., ch02-cycle.png). For a PDF, this sets the filename prefix (e.g., ch02)."
+      placeholder: "ch02-short-description.png"
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Instructions for Codex (plus any extra drag-and-drop files)
+      description: "Write plain-English notes like 'Replace the MTSS pyramid in Chapter 1' or 'Add under Section 2.3'. You can also drag and drop extra images here."
+      placeholder: "Describe where these images belong in the chapter..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: overwrite
+    attributes:
+      label: Replace existing file?
+      options:
+        - label: Allow overwriting an existing image with the exact same filename
+          required: false
