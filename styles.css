@@ -127,18 +127,25 @@ main blockquote {
   }
 }
 
-/* Hide Quarto's automatic chapter number prefix (titles already say "Chapter 1 - ...") */
+/* Hide Quarto's automatic chapter number */
 .chapter-number {
   display: none;
 }
 
-/* Remove the small leading space left behind after hiding .chapter-number */
-.chapter-title {
-  margin-left: 0;
-  padding-left: 0;
+/* Collapse the leftover "&nbsp; " text node to 0px in sidebar and breadcrumbs */
+#quarto-sidebar .menu-text:has(.chapter-number),
+#quarto-sidebar .sidebar-item-text:has(> .chapter-number),
+.breadcrumb-item a:has(.chapter-number) {
+  font-size: 0;
 }
 
-.sidebar-item-text:has(.chapter-number),
+#quarto-sidebar .menu-text:has(.chapter-number) .chapter-title,
+#quarto-sidebar .sidebar-item-text:has(> .chapter-number) .chapter-title,
+.breadcrumb-item a:has(.chapter-number) .chapter-title {
+  font-size: 0.875rem;
+}
+
+/* Keep the main heading's exact theme font size while pulling back "&nbsp; " */
 h1.title:has(.chapter-number) {
   text-indent: -0.25em;
 }
